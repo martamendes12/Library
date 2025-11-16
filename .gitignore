@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.outhyp
+*.diff
+*.dat
+lib/
+tests/
+.vscode/
+run-tests.sh
+
